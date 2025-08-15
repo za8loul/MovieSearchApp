@@ -10,10 +10,6 @@ A modern React application for searching movies, viewing details, and managing y
 - ⚡ **Responsive Design:** Works great on desktop and mobile.
 - 🖤 **Dark Theme:** Stylish black and red UI for a cinematic experience.
 
-## Screenshots
-
-![Movie Search App Screenshot](./screenshot.png) <!-- Add your screenshot file if available -->
-
 ## Getting Started
 
 ### Prerequisites
@@ -34,12 +30,18 @@ A modern React application for searching movies, viewing details, and managing y
 
 ### Usage
 . Use the search bar to find movies by title.
+
 . Click on a movie card to view detailed information.
+
 . Click the star icon to add or remove a movie from your favorites.
+
 . Access your favorites from the navigation bar.
 
 ### Technologies Used
 . React
+
 . Tailwind CSS
+
 . OMDb API
+
 . React Router
